@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 288" width="1200" height="288" role="img" aria-labelledby="title desc">
+  <title id="title">QueryLab · SQL rewrite experiments</title>
+  <desc id="desc">Median runtime reduction after 0, 25, 50, 75 and 100 training queries across five runs on 40 held-out tasks.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101e32"/><stop offset="1" stop-color="#102e3a"/></linearGradient>
+    <linearGradient id="fill" x2="0" y2="1"><stop stop-color="#42e8c2" stop-opacity=".28"/><stop offset="1" stop-color="#42e8c2" stop-opacity="0"/></linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".85" fill="#aee2ef" opacity=".12"/></pattern>
+  </defs>
+  <rect width="1200" height="288" rx="18" fill="url(#bg)"/>
+  <rect x="546" width="654" height="288" rx="18" fill="url(#dots)"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <g transform="translate(54 54) scale(1.68)">
+      <path d="M3 25L20 35 37 25v6L20 41 3 31Z" fill="#219d99"/>
+      <path d="M3 15L20 25 37 15v6L20 31 3 21Z" fill="#3cd6bf"/>
+      <path fill-rule="evenodd" d="M3 10 20 0 37 10 20 20Z M13 10 20 6 27 10 20 14Z" fill="#76f5d4"/>
+    </g>
+    <text x="139" y="111" font-size="67" font-weight="700" letter-spacing="-2.5" fill="#fff">QueryLab</text>
+    <text x="58" y="168" fill="#e2ebf8" font-size="26">Can a SQL optimizer learn from feedback?</text>
+    <g font-size="17" font-family="ui-monospace, monospace" fill="#87e4d3">
+      <text x="59" y="224">PostgreSQL</text><circle cx="186" cy="218" r="2.5"/>
+      <text x="207" y="224">Node.js</text><circle cx="299" cy="218" r="2.5"/>
+      <text x="321" y="224">Local-first</text>
+    </g>
+    <g transform="translate(652 0)">
+      <text x="0" y="54" fill="#d6e6f2" font-size="17" font-weight="600">Holdout runtime reduction</text>
+      <text x="492" y="54" fill="#a2c4cf" font-size="15" text-anchor="end">Median of 5 runs</text>
+      <path d="M0 93H492M0 150H492M0 207H492" stroke="#3b5d67" stroke-dasharray="4 5"/>
+      <path d="M12 207 129 108 246 146 363 146 480 108V207Z" fill="url(#fill)"/>
+      <path d="M12 207 129 108 246 146 363 146 480 108" stroke="#5ae2bf" stroke-width="4" stroke-linejoin="round" fill="none"/>
+      <g fill="#0e2c38" stroke="#78f2d5" stroke-width="3"><circle cx="12" cy="207" r="5"/><circle cx="129" cy="108" r="5"/><circle cx="246" cy="146" r="5"/><circle cx="363" cy="146" r="5"/><circle cx="480" cy="108" r="6" fill="#78f2d5"/></g>
+      <g font-size="16" fill="#a3bdcc" text-anchor="middle"><text x="12" y="232">0</text><text x="129" y="232">25</text><text x="246" y="232">50</text><text x="363" y="232">75</text><text x="480" y="232">100</text><text x="246" y="262">Training queries</text></g>
+      <g fill="#79f3d0" font-size="18" font-weight="600"><text x="0" y="187">0%</text><text x="129" y="89" text-anchor="middle">1.74%</text><text x="246" y="128" text-anchor="middle">1.07%</text><text x="363" y="128" text-anchor="middle">1.07%</text><text x="493" y="89" text-anchor="end">1.74%</text></g>
+    </g>
+  </g>
+</svg>

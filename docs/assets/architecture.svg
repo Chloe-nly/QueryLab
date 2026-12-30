@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="694" viewBox="0 0 1200 694" role="img" aria-labelledby="title desc">
+  <title id="title">QueryLab Architecture</title>
+  <desc id="desc">A local browser and CLI drive two separate workflows. The rewrite lab accepts optional structured suggestions. Ranking research uses only synthetic data. Both validate SQL results and save reports locally.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#63788c"/></marker>
+    <marker id="teal" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#008471"/></marker>
+    <style>
+      text{font-family:Inter,Arial,sans-serif;fill:#192d43}
+      .title{font-size:25px;font-weight:700}
+      .bar{font-size:17px;letter-spacing:1.5px;font-weight:700}
+      .head{font-size:22px;font-weight:600}
+      .sub{font-size:17px;fill:#506479}
+      .wire{fill:none;stroke:#63788c;stroke-width:2.2;marker-end:url(#arrow)}
+      .box{fill:#fff;stroke:#cad6e0;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1200" height="694" rx="18" fill="#f4f7fa"/>
+  <text x="38" y="46" class="title">QueryLab</text>
+  <text x="1160" y="45" class="bar" text-anchor="end" style="fill:#55728b">LOCAL WORKSPACE</text>
+  <g text-anchor="middle">
+    <rect class="box" x="38" y="74" width="295" height="82" rx="12"/>
+    <text x="185" y="108" class="head">Browser</text><text x="185" y="134" class="sub">public/</text>
+    <rect class="box" x="413" y="74" width="374" height="82" rx="12"/>
+    <text x="600" y="108" class="head">Node.js HTTP API</text><text x="600" y="134" class="sub">127.0.0.1 · server.js</text>
+    <rect class="box" x="867" y="74" width="295" height="82" rx="12"/>
+    <text x="1014" y="108" class="head">CLI</text><text x="1014" y="134" class="sub">cli.js · scripts/</text>
+    <path class="wire" marker-start="url(#arrow)" d="M342 115H404"/>
+    <path d="M600 156V188M1014 156V188H306" fill="none" stroke="#63788c" stroke-width="2.2"/>
+    <path class="wire" d="M306 188V215M894 188V215"/>
+    <rect x="38" y="222" width="536" height="291" rx="14" fill="#e5f5f1" stroke="#b6e2d9"/>
+    <rect x="626" y="222" width="536" height="291" rx="14" fill="#e9effc" stroke="#c6d7f3"/>
+    <text x="306" y="259" class="bar" style="fill:#006952">01  /  REWRITE LAB</text>
+    <text x="894" y="259" class="bar" style="fill:#345a9e">02  /  RANKING EXPERIMENT</text>
+    <rect class="box" x="64" y="279" width="455" height="86" rx="10"/>
+    <text x="291" y="313" class="head">Propose a rewrite</text><text x="291" y="341" class="sub">Local search or optional model parameters</text>
+    <rect class="box" x="64" y="406" width="455" height="85" rx="10"/>
+    <text x="291" y="440" class="head">Compile and verify</text><text x="291" y="468" class="sub">6 screening tasks · 3 held-out tasks</text>
+    <path class="wire" d="M291 365V399"/>
+    <path d="M519 448H546V321H525" fill="none" stroke="#008471" stroke-width="2.3" marker-end="url(#teal)"/>
+    <rect class="box" x="652" y="279" width="484" height="86" rx="10"/>
+    <text x="894" y="313" class="head">Learn from 100 tasks</text><text x="894" y="341" class="sub">Dynamic SQL · 13 scoring coefficients</text>
+    <path class="wire" d="M894 365V399"/>
+    <rect class="box" x="652" y="406" width="484" height="85" rx="10"/>
+    <text x="894" y="440" class="head">Freeze choices, then evaluate</text><text x="894" y="468" class="sub">5 checkpoints · 40 held-out tasks</text>
+    <path class="wire" d="M306 513V552M894 513V552"/>
+    <rect x="38" y="560" width="1124" height="100" rx="13" fill="#14283d"/>
+    <text x="272" y="601" class="head" style="fill:#fff">PostgreSQL execution</text>
+    <text x="272" y="632" class="sub" style="fill:#c4d5e4">PGlite · optional PG for rewrite lab</text>
+    <path d="M481 610H556M834 610H909" stroke="#78d9c5" stroke-width="2.5"/>
+    <text x="695" y="601" class="head" style="fill:#fff">Result checks</text>
+    <text x="695" y="632" class="sub" style="fill:#c4d5e4">Rows · values · timings</text>
+    <text x="1026" y="601" class="head" style="fill:#fff">Local reports</text>
+    <text x="1026" y="632" class="sub" style="fill:#c4d5e4">JSON · Markdown</text>
+  </g>
+</svg>

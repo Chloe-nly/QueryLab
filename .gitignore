@@ -1,0 +1,45 @@
+# Local dependencies and test output
+node_modules/
+coverage/
+*.log
+.DS_Store
+
+# Local credentials and database files
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+.pgpass
+/pgdata/
+# Experiment history and exported reports
+/runs/
+/QueryLab-*.json
+/QueryLab-*.md
+/work/
+
+# Private settings and local packaging
+*.local
+*.local.*
+*.zip
+*.tgz
+*.p12
+*.pfx
+*.jks
+credentials*.json
+secrets*.json
+*.har
+__pycache__/
+/dist/
+/.private/
+
+# IDE metadata and local test artifacts
+.idea/
+.vscode/
+*.swp
+.nyc_output/
+test-results/
+playwright-report/
+*.pem.*
+*.crt
+.envrc
